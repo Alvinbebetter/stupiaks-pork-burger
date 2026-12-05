@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#f4bf41" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="阿笨的猪堡店" />
+    <meta property="og:title" content="阿笨的猪堡店 · Stupiak’s Pork Burger" />
+    <meta property="og:description" content="古晋阿笨的猪堡店小游戏 · 单手拖动经营你的猪堡店，进度自动保存在你的设备里！" />
+    <meta property="og:image" content="./brand.jpg" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>阿笨的猪堡店</title>
+    <script type="module" crossorigin src="./assets/index-CBgtDDrf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-jgkayP.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="阿笨的猪堡店，拖动下半屏移动"></canvas>
+      <div id="loading">
+        <span class="brand">STUPIAK’S</span>
+        <h1>阿笨的猪堡店</h1>
+        <p>正在准备厨房…</p>
+        <div class="loading-line"></div>
+      </div>
+      <header id="hud" hidden>
+        <div class="wallet">
+          <span class="coin">●</span><strong id="money">0</strong>
+          <div class="level">
+            <b id="level">Lv. 1</b><span class="xp"><i id="xp"></i></span>
+          </div>
+        </div>
+        <div id="save-state">本机自动存档</div>
+      </header>
+      <div id="coach" hidden></div>
+      <div id="toast" aria-live="polite"></div>
+      <div id="world-labels"></div>
+      <div id="capacity" hidden></div>
+      <button id="achievements" hidden aria-label="成就">
+        🏆<i id="reward-dot"></i>
+      </button>
+      <div id="modal" hidden></div>
+      <div id="rotate">竖屏体验更好 · 电脑也可用 WASD 或方向键</div>
+    </div>
+  </body>
+</html>
